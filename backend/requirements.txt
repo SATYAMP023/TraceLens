@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+pypdf
+PyMuPDF
+opencv-python
+numpy
+imagehash
+python-dotenv
+pytest
+httpx
+c2pa-python==0.39.1

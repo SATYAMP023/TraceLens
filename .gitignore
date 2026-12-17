@@ -1,0 +1,66 @@
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+tokens.json
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Private forensic evidence
+sample_files/
+uploads/
+reports/
+temp/
+tmp/
+logs/
+*.log
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# External tools
+exiftool.exe
+exiftool_files/
+
+# Distribution files
+*.zip
+*.tar.gz
+*.egg-info/
