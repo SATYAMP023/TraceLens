@@ -11,3 +11,4 @@ python-dotenv
 pytest
 httpx
 c2pa-python==0.39.1
+reportlab==4.4.9

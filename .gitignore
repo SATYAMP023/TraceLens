@@ -32,6 +32,9 @@ tokens.json
 *.sqlite3-journal
 *.sqlite3-wal
 *.sqlite3-shm
+*.db-journal
+*.db-wal
+*.db-shm
 
 # Private forensic evidence
 sample_files/
@@ -46,6 +49,8 @@ logs/
 node_modules/
 dist/
 build/
+*.tsbuildinfo
+.vite/
 
 # IDE configuration
 .vscode/

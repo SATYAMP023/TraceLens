@@ -6,11 +6,26 @@ All notable TraceLens development milestones are recorded here. Version numbers 
 
 ### Planned
 
-- Phase 4.7: Unified downloadable PDF and JSON forensic investigation reports, with evidence status, limitations, identifiers and report fingerprints.
 - Phase 5: React frontend and interactive evidence visualization.
 - Phase 6: PostgreSQL, user authentication, role-based access and secure investigation storage.
 - Phase 7: Explainable AI-assisted investigation and anomaly analysis.
 - Phase 8: Parser and network isolation, production security, end-to-end testing, CI/CD and deployment.
+
+## [0.4.7] — Forensic report export (release candidate)
+
+### Added
+
+- Single-file report export endpoint with PDF, JSON and ZIP bundle formats.
+- Shared report IDs and canonical evidence payload digests; separate source and artifact SHA-256 hashes.
+- Bounded PDF summaries, structured analyzer evidence in JSON, UTC generation time and explicit evidence limitations.
+- Optional authorized custody snapshots with fingerprint matching and checkpoint comparison.
+- Input and structured evidence limits, temporary-file cleanup and no-store download responses.
+- 14 automated tests for report integrity, output formats, upload validation, authorization, fingerprint mismatch and cleanup.
+
+### Verification and limitations
+
+- Report tests passed in the generation environment; analyzer calls were mocked, custody used a real temporary SQLite database. Full Windows integration and the combined regression count remain to be verified before publication.
+- PDF is a summary, not a forensic certification. Report hashes are not signatures. Comparison export and production security hardening remain pending.
 
 ## [0.4.6] — Initial repository milestone
 
